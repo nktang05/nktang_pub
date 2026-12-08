@@ -1581,3 +1581,64 @@ section + section {
     --modal-scale: calc(0.45 + 0.4 * (min(100vw, 800px) / 800));
   }
 }
+
+/* =========================================
+   NICOLE'S NEWS CALLOUT
+========================================= */
+.nicoles-news {
+  max-width: 1150px;
+  margin: 2rem auto 4rem;
+  padding: 0 2rem;
+}
+
+.nicoles-news-content {
+  background: linear-gradient(135deg, var(--navy-deep), var(--navy-mid));
+  color: var(--ivory);
+  border-radius: 16px;
+  padding: 2rem 2.5rem;
+  box-shadow: 0 8px 22px rgba(27, 42, 65, 0.12);
+  text-align: left;
+}
+
+.nicoles-news-eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--rosegold-light);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.nicoles-news-content h3 {
+  margin: 0 0 0.45rem;
+  color: var(--ivory);
+  font-size: 1.65rem;
+}
+
+.nicoles-news-content p:not(.nicoles-news-eyebrow) {
+  margin: 0;
+  color: var(--ivory);
+}
+
+.nicoles-news-content .button {
+  margin-top: 1.1rem;
+}
+
+.nicoles-news-page {
+  max-width: 900px;
+  margin: 5rem auto;
+  padding: 3rem;
+  background: var(--ivory);
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(27, 42, 65, 0.08);
+  text-align: center;
+}
+
+.nicoles-news-page h1 {
+  margin: 0.25rem 0 0.75rem;
+  color: var(--navy-deep);
+}
+
+.nicoles-news-page p:last-child {
+  margin: 0;
+}
